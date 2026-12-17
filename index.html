@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masin VVM | BCA Student Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">masin<span>.vvm</span></a>
+  <button id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a><a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a><a href="#activities">Activities</a>
+    <a href="#games">Games</a><a href="#contact">Contact</a>
+    <button id="themeBtn" aria-label="Toggle dark mode">◐</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="floating" aria-hidden="true"><i>💻</i><i>🤖</i><i>{ }</i><i>&lt;/&gt;</i></div>
+  <div>
+    <span class="burst" aria-hidden="true">Hello, World!</span>
+    <h1>Masin vvm</h1>
+    <p class="role">BCA 1st-Year Student, Jain University</p>
+    <p class="typing">I am <span id="typed"></span></p>
+    <p class="bubble">An enthusiastic BCA student passionate about programming, technology and problem-solving. I am exploring computer science and building practical skills through projects and continuous learning.</p>
+    <div class="row">
+      <a class="btn" href="#projects">View my projects</a>
+      <button class="btn alt" id="resumeBtn">Download resume</button>
+      <a class="btn alt" data-profile="github">GitHub</a>
+      <a class="btn alt" data-profile="linkedin">LinkedIn</a>
+    </div>
+  </div>
+  <img id="photo" class="photo" alt="Profile photo of Masin (placeholder)">
+</section>
+
+<div class="road" aria-hidden="true">
+  <span style="--x:10%; --time:9s; --delay:-1s"><b>🚗</b></span>
+  <span style="--x:35%; --time:6s; --delay:-3s"><b>🏍️</b></span>
+  <span style="--x:60%; --time:11s; --delay:-7s"><b>🚕</b></span>
+  <span style="--x:82%; --time:15s; --delay:-9s"><b>🚲</b></span>
+</div>
+
+<section id="about" class="reveal">
+  <h2>About me</h2>
+  <div class="grid">
+    <article class="card"><h3>Education</h3><p>I am in the first year of a Bachelor of Computer Applications at Jain University.</p></article>
+    <article class="card"><h3>Why BCA</h3><p>[Edit] I chose BCA to understand how software works and to learn to build it myself.</p></article>
+    <article class="card"><h3>Interests</h3><p>[Edit] Web development, UI/UX design and solving programming problems.</p></article>
+    <article class="card"><h3>Goals</h3><p>[Edit] Build a strong foundation now, then grow into a role that joins design and development.</p></article>
+  </div>
+</section>
+
+<section id="skills" class="band reveal">
+  <h2>Skills I am building</h2>
+  <p>Edit this list so it shows only what you have actually learned.</p>
+  <div class="grid" id="skillGrid"></div>
+</section>
+
+<section id="achievements" class="spotlight reveal">
+  <h2>Achievements</h2>
+  <p>These are sample placeholders, not real results. Replace them with your own.</p>
+  <div class="row" id="filters"></div>
+  <div class="grid" id="achievementGrid"></div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+  <p>Sample project ideas. Keep the ones you build.</p>
+  <div class="grid" id="projectGrid"></div>
+</section>
+
+<section id="certifications" class="band reveal">
+  <h2>Certifications</h2>
+  <p>Placeholders until you add real certificates.</p>
+  <div class="grid" id="certGrid"></div>
+</section>
+
+<section id="activities" class="reveal">
+  <h2>Workshops and activities</h2>
+  <ul class="timeline" id="activityList"></ul>
+</section>
+
+<section id="education" class="reveal">
+  <h2>Education</h2>
+  <ul class="timeline">
+    <li><h3>Bachelor of Computer Applications</h3><p>First year, Jain University (college and university). Expected graduation: [year].</p></li>
+    <li><h3>[Previous qualification]</h3><p>[School or board], [year of completion]</p></li>
+  </ul>
+</section>
+
+<section id="games" class="reveal">
+  <h2>Mini games</h2>
+  <div class="grid">
+    <article class="card game">
+      <h3>Tic-Tac-Toe</h3>
+      <p id="tttStatus" role="status"></p>
+      <div id="board"></div>
+      <button class="btn" id="tttReset">Play again</button>
+    </article>
+    <article class="card game">
+      <h3>Bug Squash</h3>
+      <p id="bugStatus" role="status">Squash 🐛 for points. Don't hit ✅ working code!</p>
+      <div id="bugBoard"></div>
+      <button class="btn" id="bugStart">Start debugging</button>
+    </article>
+    <article class="card game">
+      <h3>Road dodge</h3>
+      <p id="raceStatus" role="status">Pick a ride, then dodge the traffic.</p>
+      <div class="row">
+        <button class="btn" data-ride="car">Drive car</button>
+        <button class="btn" data-ride="bike">Ride bike</button>
+      </div>
+      <canvas id="race" width="240" height="320" aria-label="Road dodge game"></canvas>
+      <div class="row">
+        <button class="btn alt" id="leftBtn" aria-label="Move left">◀</button>
+        <button class="btn alt" id="rightBtn" aria-label="Move right">▶</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="contact" class="band reveal">
+  <h2>Contact</h2>
+  <div class="two">
+    <div>
+      <p>Email: <a href="mailto:masinvvm@gmail.com">masinvvm@gmail.com</a></p>
+      <p><a data-profile="linkedin">LinkedIn profile</a></p>
+      <p><a data-profile="github">GitHub profile</a></p>
+      <p>Location: [optional]</p>
+    </div>
+    <form id="form" novalidate>
+      <label>Name <input name="name"></label>
+      <label>Email <input name="email" type="email"></label>
+      <label>Subject <input name="subject"></label>
+      <label>Message <textarea name="message" rows="4"></textarea></label>
+      <button class="btn">Open in email app</button>
+      <p id="formStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Masin VVM</footer>
+<button id="topBtn" class="btn" aria-label="Back to top">↑</button>
+<dialog id="preview">
+  <h3 id="previewTitle"></h3>
+  <img id="previewImg" alt="">
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
